@@ -58,7 +58,7 @@ function renderProducts(filter = "all") {
 
     grid.innerHTML = filtered.map(item => {
         const message = encodeURIComponent(`Hello SignalPro, I would like to order: ${item.name} ($${item.price}).`);
-        const waLink = `https://wa.me{WHATSAPP_NUMBER}?text=${message}`;
+        const waLink = `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`;
         return `
             <article class="item-box">
                 <div>
