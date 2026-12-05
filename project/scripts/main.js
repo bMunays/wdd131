@@ -60,10 +60,10 @@ function renderProducts(filter = "all") {
         const message = encodeURIComponent(`Hello SignalPro, I would like to order: ${item.name} ($${item.price}).`);
         const waLink = `https://wa.me{WHATSAPP_NUMBER}?text=${message}`;
         return `
-            <article class="card">
+            <article class="item-box">
                 <div>
                     <img src="${item.img}" alt="${item.name}" width="400" height="260" loading="lazy">
-                    <div class="card-meta">
+                    <div class="item-meta">
                         <h3>${item.name}</h3>
                         <span class="price">$${item.price}</span>
                     </div>

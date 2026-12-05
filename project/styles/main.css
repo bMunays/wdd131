@@ -26,7 +26,7 @@ body {
     line-height: 1.6;
 }
 
-.container {
+.page-wrap {
     width: min(1080px, 92%);
     margin-inline: auto;
 }
@@ -130,7 +130,7 @@ h3 {
     color: var(--secondary);
 }
 
-.btn-group {
+.cta-group {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
@@ -209,7 +209,7 @@ h3 {
     margin-bottom: 2.5rem;
 }
 
-.card {
+.item-box {
     background: var(--card);
     border: 1px solid var(--border);
     border-radius: 10px;
@@ -219,7 +219,7 @@ h3 {
     justify-content: space-between;
 }
 
-.card img {
+.item-box img {
     width: 100%;
     height: 180px;
     object-fit: cover;
@@ -228,7 +228,7 @@ h3 {
     margin-bottom: 0.85rem;
 }
 
-.card-meta {
+.item-meta {
     display: flex;
     justify-content: space-between;
     align-items: center;
