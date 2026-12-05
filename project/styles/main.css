@@ -155,7 +155,7 @@ h3 {
     color: var(--light);
 }
 
-.secondary-secondary {
+.action-secondary {
     background: var(--secondary);
     border-color: var(--secondary);
     color: var(--light);
