@@ -8,9 +8,9 @@
     <link rel="icon" href="images/logo.webp" type="image/webp">
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
         rel="stylesheet">
-    <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="styles/main.css">
     <script src="scripts/main.js" defer></script>
 </head>
@@ -96,12 +96,11 @@
                 <label for="notes">Additional Notes (Optional)
                     <textarea id="notes" name="notes" rows="3" placeholder="Decoder model or preferred day..."></textarea>
                 </label>
-                <button class="btn btn-primary" type="submit">Prepare WhatsApp Booking</button>
+                <button class="action-btn action-primary" type="submit">Prepare WhatsApp Booking</button>
             </form>
-            <p id="form-status" role="status" style="margin-top:1rem;"></p>
+            <p id="form-status" role="status"></p>
         </section>
     </main>
-    
     <footer>
         <div class="container">
             <p>&copy; <span id="current-year"></span> SignalPro Satellite &amp; Decoders | <a

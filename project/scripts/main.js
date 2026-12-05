@@ -69,7 +69,7 @@ function renderProducts(filter = "all") {
                     </div>
                     <p>${item.desc}</p>
                 </div>
-                <a class="btn btn-primary" href="${waLink}" target="_blank" rel="noopener">Order on WhatsApp</a>
+                <a class="action-btn action-primary" href="${waLink}" target="_blank" rel="noopener">Order on WhatsApp</a>
             </article>
         `;
     }).join("");

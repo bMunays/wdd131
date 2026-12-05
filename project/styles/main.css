@@ -137,7 +137,7 @@ h3 {
     margin-top: 1rem;
 }
 
-.btn {
+.action-btn {
     display: inline-block;
     padding: 0.65rem 1.1rem;
     border-radius: 6px;
@@ -150,23 +150,23 @@ h3 {
     text-align: center;
 }
 
-.btn-primary {
+.action-primary {
     background: var(--primary);
     color: var(--light);
 }
 
-.btn-secondary {
+.secondary-secondary {
     background: var(--secondary);
     border-color: var(--secondary);
     color: var(--light);
 }
 
-.btn-outline {
+.action-outline {
     background: var(--card);
     color: var(--primary);
 }
 
-.btn:hover {
+.action-btn:hover {
     opacity: 0.92;
 }
 
