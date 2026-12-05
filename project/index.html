@@ -3,9 +3,67 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SignalPro Satellite & Decoders: Shop DStv, IKS, Moreplex, and Azam HD decoders and accessories in Harare with direct WhatsApp ordering.">
     <title>Home | SignalPro Satellite & Decoders</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
 </head>
 <body>
+    <header>
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">
+                <img src="images/logo.webp" alt="SignalPro Logo" width="44" height="44">
+                <span>SignalPro Satellite &amp; Decoders</span>
+            </a>
+            <button id="menu-btn" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+            <nav id="primary-nav">
+                <ul>
+                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
     
+    <main class="container">
+        <section class="hero">
+            <h1>HD Decoders &amp; Satellite Setup</h1>
+            <p>Reliable DStv, IKS, Moreplex, and Azam hardware plus professional dish alignment across Harare. Tap any item
+                below to order directly via WhatsApp Business.</p>
+            <div class="btn-group">
+                <a class="btn btn-primary" href="#catalog">Browse Catalog</a>
+                <a class="btn btn-secondary" href="https://wa.me" target="_blank" rel="noopener">Chat on WhatsApp
+                    Business</a>
+            </div>
+        </section>
+    
+        <section id="catalog" aria-labelledby="catalog-heading">
+            <div class="filter-bar">
+                <div>
+                    <h2 id="catalog-heading" style="margin-bottom:0.2rem;">Hardware Catalog</h2>
+                    <small id="item-count">Showing 6 item(s)</small>
+                </div>
+                <div class="filter-btns" role="group" aria-label="Filter products by category">
+                    <button class="filter-btn active" data-filter="all">All Products</button>
+                    <button class="filter-btn" data-filter="decoders">Decoders</button>
+                    <button class="filter-btn" data-filter="accessories">Accessories</button>
+                </div>
+            </div>
+            <div id="product-grid" class="grid"></div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> SignalPro Satellite &amp; Decoders | <a
+                    href="references.html">References</a></p>
+            <p><small id="last-modified"></small></p>
+        </div>
+    </footer>
 </body>
 </html>
