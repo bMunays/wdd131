@@ -6,8 +6,62 @@
     <meta name="author" content="Brighton Munezi">
     <title>About | SignalPro Satellite & Decoders</title>
     <link rel="icon" href="images/logo.webp" type="image/webp">
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
 </head>
 <body>
+    <header>
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html">
+                <img src="images/logo.webp" alt="SignalPro Logo" width="44" height="44">
+                <span>SignalPro Satellite &amp; Decoders</span>
+            </a>
+            <button id="menu-btn" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+            <nav id="primary-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a class="active" href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
     
+    <main class="container">
+        <section class="hero">
+            <h1>About SignalPro Satellite &amp; Decoders</h1>
+            <p>Based in Mutare, we supply genuine HD satellite decoders, replacement accessories, and same-day dish
+                installation services for homes, lodges, and offices.</p>
+        </section>
+    
+        <section class="grid">
+            <article class="card">
+                <h3>Why Choose Us</h3>
+                <p>All decoders include a 6-month hardware warranty and pre-sale signal verification before dispatch.</p>
+            </article>
+            <article class="card">
+                <h3>Fast WhatsApp Ordering</h3>
+                <p>No complicated checkout forms—tap any product to confirm stock and arrange same-day delivery or pickup.
+                </p>
+            </article>
+            <article class="card">
+                <h3>Contact &amp; Hours</h3>
+                <p>Mon–Sat: 8:00 AM – 6:00 PM<br>Mutare Urban &amp; Mutare Rural<br>WhatsApp: +263 71 823 1136</p>
+            </article>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> SignalPro Satellite &amp; Decoders | <a
+                    href="references.html">References</a></p>
+            <p><small id="last-modified"></small></p>
+        </div>
+    </footer>
 </body>
 </html>
