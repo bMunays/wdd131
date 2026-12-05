@@ -126,7 +126,7 @@ function setupBookingForm() {
         const newCount = previousCount + 1;
         localStorage.setItem("signalpro_bookings", `${newCount}`);
         const text = encodeURIComponent(`Hello SignalPro, my name is ${name} in ${suburb}. I want to book: ${service}.`);
-        status.innerHTML = `Thank you, <strong>${name}</strong>! Request #${newCount} logged. <a href="https://wa.me{WHATSAPP_NUMBER}?text=${text}" target="_blank" rel="noopener">Click here to confirm on WhatsApp</a>.`;
+        status.innerHTML = `Thank you, <strong>${name}</strong>! Request #${newCount} logged. <a href="[https://wa.me/$](https://wa.me/$){WHATSAPP_NUMBER}?text=${text}" target="_blank" rel="noopener">Click here to confirm on WhatsApp</a>.`;
         form.reset();
     });
 }
